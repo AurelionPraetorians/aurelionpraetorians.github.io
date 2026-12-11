@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Open in Tessera · Aurelion Praetorians</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #0A0E14; color: #E8EDF2; font: 17px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 34rem; margin: 0 auto; padding: 3rem 1.5rem; }
+  .mark { font: 700 1.6rem Georgia, serif; }
+  .sub { color: #8A97A6; font-size: .8rem; margin-bottom: 2rem; }
+  h1 { font: 400 2rem/1.2 Georgia, serif; margin: 0 0 1rem; }
+  ol { padding-left: 1.2rem; } li { margin: .5rem 0; }
+  button { width: 100%; padding: .9rem; margin: 1.2rem 0 .6rem; font: 600 1.05rem system-ui, sans-serif;
+           color: #0A0E14; background: #D4AF6A; border: 0; border-radius: 12px; }
+  .small { color: #8A97A6; font-size: .85rem; }
+  .ok { color: #6CCB9E; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark">Tessera</div>
+  <div class="sub">from Aurelion Praetorians</div>
+  <h1>This invite opens in Tessera.</h1>
+  <p>You're seeing this page because Tessera isn't on this phone yet, or this isn't the phone you'll use.</p>
+  <ol>
+    <li>Install Tessera on your phone, from the message we sent you.</li>
+    <li>Come back to our email and tap the invite link again. It opens Tessera directly.</li>
+  </ol>
+  <button id="copy" hidden>Copy the invite for Tessera</button>
+  <p class="small" id="note"></p>
+  <p class="small">Your invite stays on your phone: this page never receives it. We will never ask you for a password.
+  If anything here feels wrong, call us on the number you already have for us.</p>
+</main>
+<script>
+  // The invite rides after "#", which browsers never send to any server. It is only offered for copying.
+  const invite = location.hash.slice(1);
+  const btn = document.getElementById('copy'), note = document.getElementById('note');
+  if (/^i=[2-9A-HJKMNP-Z]{10}&o=[a-z2-7]{56}\.onion&k=[0-9a-f]{64}$/.test(invite)) {
+    btn.hidden = false;
+    btn.onclick = async () => {
+      try { await navigator.clipboard.writeText(location.href); note.textContent = 'Copied. Once Tessera is installed, paste it on its first screen.'; note.className = 'small ok'; }
+      catch (e) { note.textContent = 'Copying did not work here: tap the link in our email again once Tessera is installed.'; }
+    };
+  }
+</script>
+</body>
+</html>

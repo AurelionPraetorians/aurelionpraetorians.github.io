@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.aurelionpraetorians.tessera",
+    "sha256_cert_fingerprints": ["59:A0:D8:FC:BD:56:87:50:7E:3E:C9:25:32:EE:BB:9C:04:ED:9B:76:C4:6D:35:04:DB:AC:48:A3:4B:D8:47:FB"]
+  }
+}]
