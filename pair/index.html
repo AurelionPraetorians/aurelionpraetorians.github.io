@@ -18,6 +18,11 @@
            color: #0A0E14; background: #D4AF6A; border: 0; border-radius: 12px; }
   .small { color: #8A97A6; font-size: .85rem; }
   .ok { color: #6CCB9E; }
+  a.dl { display: block; text-align: center; text-decoration: none; padding: .9rem; margin: 1.2rem 0 .4rem; font: 600 1.05rem system-ui, sans-serif;
+         color: #0A0E14; background: #D4AF6A; border-radius: 12px; }
+  h2 { font: 400 1.3rem Georgia, serif; margin: 2rem 0 .5rem; }
+  code { font-size: .78rem; word-break: break-all; color: #E8EDF2; }
+  button.alt { background: transparent; color: #D4AF6A; border: 1px solid #D4AF6A; }
 </style>
 </head>
 <body>
@@ -26,12 +31,28 @@
   <div class="sub">from Aurelion Praetorians</div>
   <h1>This invite opens in Tessera.</h1>
   <p>You're seeing this page because Tessera isn't on this phone yet, or this isn't the phone you'll use.</p>
+
+  <h2>1. Get Tessera</h2>
+  <a class="dl" href="https://github.com/AurelionPraetorians/aurelionpraetorians.github.io/releases/latest/download/Tessera.apk">Download Tessera</a>
+  <p class="small">Version 1.0.14 for Android 14 or newer · about 7.9 MB · from our page on GitHub.</p>
+
+  <h2>2. Install it</h2>
   <ol>
-    <li>Install Tessera on your phone, from the message we sent you.</li>
-    <li>Come back to our email and tap the invite link again. It opens Tessera directly.</li>
+    <li>When the download finishes, tap <b>Open</b> (or find <b>Tessera.apk</b> in your Downloads and tap it).</li>
+    <li>Your phone says it isn't allowed to install apps from this source. Tap <b>Settings</b>, switch on <b>Allow from this source</b>, then go back.</li>
+    <li>Tap <b>Install</b>. If Google Play Protect warns that it doesn't recognise the app, tap <b>More details</b>, then <b>Install anyway</b>. Tessera isn't in the Play Store yet, so Google doesn't know it.</li>
+    <li>Afterwards you can switch <b>Allow from this source</b> back off.</li>
   </ol>
-  <button id="copy" hidden>Copy the invite for Tessera</button>
+
+  <h2>3. Open your invite</h2>
+  <p>Come back to our email and tap the invite link again. It opens Tessera directly.</p>
+  <button id="copy" class="alt" hidden>Or copy the invite, to paste into Tessera</button>
   <p class="small" id="note"></p>
+  <h2>Is it really ours?</h2>
+  <p class="small">Every genuine Tessera carries our stamp. On a call, we can read you its ID to compare:</p>
+  <p><code>7F:94:BE:01:4B:0C:FC:7D:2A:0A:CA:E2:BF:19:38:50:18:ED:20:11:27:A1:76:BD:EF:9F:55:2F:3D:73:A3:A6</code></p>
+  <p class="small">The file's own fingerprint (SHA-256): <code>d78cc04d06e5c51c660f1dbbfbf7542dd2eef730f7b5eca82edf219755bae8ec</code></p>
+
   <p class="small">Your invite stays on your phone: this page never receives it. We will never ask you for a password.
   If anything here feels wrong, call us on the number you already have for us.</p>
 </main>
